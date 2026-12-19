@@ -63,21 +63,21 @@ That's about it :/
 
 ## FAQ
 
-#### Q: Why did you start this project?
+ **Q:** Why did you start this project?
 
-A: A while back, I saw a few people on YouTube [making Lichtenberg figures on wood](https://www.youtube.com/watch?v=BxjtCAp9JWo) and thought that it looked cool. Since I didn't [lack a sufficient amount of self-preservation](https://www.woodturner.org/Woodturner/Woodturner/Resources/Safety-Materials/Safety-Fractal-Burning-Lichtenburg-Burning.aspx), I thought it'd be a better idea to simulate it on the computer instead.
+**A:** A while back, I saw a few people on YouTube [making Lichtenberg figures on wood](https://www.youtube.com/watch?v=BxjtCAp9JWo) and thought that it looked cool. Since I didn't [lack a sufficient amount of self-preservation](https://www.woodturner.org/Woodturner/Woodturner/Resources/Safety-Materials/Safety-Fractal-Burning-Lichtenburg-Burning.aspx), I thought it'd be a better idea to simulate it on the computer instead.
 
-#### Q: Your figures don't really look like Lichtenberg figures...
+**Q:** Your figures don't really look like Lichtenberg figures...
 
-A: That was a valid criticism back in 2022. Now you're just being picky.
+**A:** That was a valid criticism back in 2022. Now you're just being picky.
 
-#### Q: What do I do when I'm asked whether I want to include anisotropies?
+**Q:** What do I do when I'm asked whether I want to include anisotropies?
 
-A: Say no, please say no. I'm working on that.
+**A:** Say no, please say no. I'm working on that.
 
-#### Q: Why can we no longer set our own starting positions for algorithms v3 and v4?
+**Q:** Why can we no longer set our own starting positions for algorithms v3 and v4?
 
-A: Because I said so.
+**A:** Because I said so.
 
 
 ## Feedback
